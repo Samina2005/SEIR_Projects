@@ -7,7 +7,6 @@ def scrape_url(url):
 
     options = Options()
     options.add_argument("--headless")   
-    options.add_argument("--disable-gpu")
 
     driver = webdriver.Chrome(options=options)
 
@@ -44,4 +43,5 @@ print(body)
 
 print("\nLINKS:")
 for link in links[:10]:
+
     print(link)
